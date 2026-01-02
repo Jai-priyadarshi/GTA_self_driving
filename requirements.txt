@@ -1,0 +1,11 @@
+numpy
+opencv-python
+mss
+pydirectinput
+gymnasium>=0.29.1
+stable-baselines3[extra]
+torch
+torchvision
+torchaudio
+shimmy>=2.0
+
